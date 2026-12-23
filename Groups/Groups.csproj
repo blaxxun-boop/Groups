@@ -147,6 +147,7 @@
         <EmbeddedResource Include="icons\groupPlayerIcon.png"/>
         <EmbeddedResource Include="icons\groupLeaderIcon.png"/>
         <EmbeddedResource Include="translations\English.yml"/>
+        <EmbeddedResource Include="translations\Ukrainian.yml"/>
     </ItemGroup>
     <ItemGroup>
         <Content Include="Libs\APIManager.dll">
